@@ -21,8 +21,12 @@
    (sampul: `.../sampul.jpg`). Isi `videoUrl` dan `coverUrl` post di Ruang Redaksi.
 
 ## Suara
-ElevenLabs dipanggil tanpa kunci di kode: kunci disisipkan proxy (Rahasia jaringan api.elevenlabs.io,
-header xi-api-key). Jika 401/kuota habis → otomatis Piper → otomatis tanpa suara.
+Suara HANYA ElevenLabs (pilihan admin). Kunci disisipkan proxy (Rahasia jaringan api.elevenlabs.io,
+header xi-api-key), jangan pernah menulis kunci di kode. Suara tetap: ELEVENLABS_VOICE_ID (lihat
+meta/strategi di Ruang Redaksi bila sudah dipilih). Jika ElevenLabs gagal (401/kuota habis), video tetap
+dirender TANPA suara dan post diberi catatan "SUARA GAGAL: <pesan galat>" agar admin tahu.
+Piper hanya dipakai bila admin meminta (PIPER_FALLBACK=1); langkah persiapan Piper boleh dilewati.
+Selalu push ke branch main (link publik memakai main).
 Jika memakai ElevenLabs paket gratis, tambahkan "Suara: ElevenLabs" di caption.
 
 ## Tes suara (bila diminta "jalankan tes suara")

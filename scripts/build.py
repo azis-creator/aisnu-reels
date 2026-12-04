@@ -87,8 +87,9 @@ def main(src):
         s.pop("vo", None)
         if text:
             mp3 = os.path.join(vodir, f"{i+1:02d}.mp3")
-            ok = (engine in (None, "elevenlabs") and tts_eleven(text, mp3) and "elevenlabs") or \
-                 (tts_piper(text, mp3) and "piper")
+            ok = tts_eleven(text, mp3) and "elevenlabs"
+            if not ok and os.environ.get("PIPER_FALLBACK") == "1":
+                ok = tts_piper(text, mp3) and "piper"
             if ok:
                 engine = engine or ok
                 s["vo"] = os.path.relpath(mp3, PUB)
