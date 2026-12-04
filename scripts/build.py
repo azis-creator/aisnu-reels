@@ -14,7 +14,7 @@ naskah.json:
   ]
 }
 
-Suara: ElevenLabs jika ELEVENLABS_API_KEY ada (ELEVENLABS_VOICE_ID opsional),
+Suara: ElevenLabs (kunci lewat Network secret api.elevenlabs.io) (ELEVENLABS_VOICE_ID opsional),
 lalu Piper (voices/id_ID-news_tts-medium.onnx) sebagai cadangan, lalu tanpa suara.
 SFX: dipilih acak dari public/sfx/<jenis>/. Musik: acak dari public/music/.
 """
@@ -33,8 +33,10 @@ def dur(path):
 
 
 def tts_eleven(text, out):
+    # Kunci disisipkan otomatis oleh proxy (Network secret, header xi-api-key);
+    # ELEVENLABS_API_KEY hanya dipakai bila diset di lingkungan.
     key = os.environ.get("ELEVENLABS_API_KEY")
-    if not key:
+    if os.environ.get("ELEVENLABS_OFF") == "1":
         return False
     voice = os.environ.get("ELEVENLABS_VOICE_ID", "JBFqnCBsd6RMkjVDRZzb")
     body = json.dumps({"text": text, "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2"),
@@ -42,7 +44,7 @@ def tts_eleven(text, out):
                        "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.2}}).encode()
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
-        data=body, headers={"xi-api-key": key, "Content-Type": "application/json"})
+        data=body, headers={**({"xi-api-key": key} if key else {}), "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=120) as r, open(out, "wb") as f:
             f.write(r.read())
