@@ -6,9 +6,11 @@
    "narration": "Ia percaya, santriwati tidak punya batas untuk belajar dan berkarya. Dan ia membuktikannya.",
    "style": "cover",
    "image": "img/santriwati-1.jpg",
+   "vo": "vo/2026-12-05-7/01.mp3",
+   "secs": 7.08,
    "sfx": [
     {
-     "file": "sfx/impact/dragon-studio-heavy-impact-loud-515259.mp3",
+     "file": "sfx/impact/dragon-studio-hard-heavy-impact-515256.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -18,9 +20,11 @@
    "onscreen": "Nyai Hj. Badriyah Fayumi",
    "narration": "Namanya Nyai Hajjah Badriyah Fayumi. Lahir di Pati tahun 1971, ia menimba ilmu hingga Universitas Al-Azhar, Kairo.",
    "style": "tokoh",
+   "vo": "vo/2026-12-05-7/02.mp3",
+   "secs": 10.79,
    "sfx": [
     {
-     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-swing-487667.mp3",
+     "file": "sfx/whoosh/dbsound-short-simple-whoosh-609448.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -31,35 +35,8 @@
    "narration": "Bersama KH Abubakar Rahziz, ia mengasuh Pesantren Mahasina di Jatiwaringin, Bekasi, pesantren Al-Qur'an dan hadis untuk melahirkan kader ulama.",
    "style": "",
    "image": "img/santriwati-2.jpg",
-   "sfx": [
-    {
-     "file": "sfx/whoosh/dragon-studio-whoosh-effect-405447.mp3",
-     "at": 0,
-     "vol": 0.4
-    }
-   ]
-  },
-  {
-   "onscreen": "2022 semua lolos PTN",
-   "narration": "Mahasina berawal dari tempat mengaji sore hingga malam. Kini ada SMP dan SMA. Tahun 2022, semua santrinya yang ikut seleksi PTN, lolos.",
-   "style": "stat",
-   "sfx": [
-    {
-     "file": "sfx/riser/creatorshome-sharp-riser-327342.mp3",
-     "at": 0,
-     "vol": 0.4
-    },
-    {
-     "file": "sfx/impact/universfield-cinematic-impact-hit-352702.mp3",
-     "at": 12,
-     "vol": 0.45
-    }
-   ]
-  },
-  {
-   "onscreen": "Penjaga hak anak",
-   "narration": "Ia pernah menjadi komisioner KPAI, 2010 sampai 2014. Di pesantrennya, pengasuh, pendamping, dan guru membentuk satgas pencegahan kekerasan.",
-   "style": "",
+   "vo": "vo/2026-12-05-7/03.mp3",
+   "secs": 10.97,
    "sfx": [
     {
      "file": "sfx/whoosh/dragon-studio-epic-whoosh-478371.mp3",
@@ -69,9 +46,44 @@
    ]
   },
   {
+   "onscreen": "2022 semua lolos PTN",
+   "narration": "Mahasina berawal dari tempat mengaji sore hingga malam. Kini ada SMP dan SMA. Tahun 2022, semua santrinya yang ikut seleksi PTN, lolos.",
+   "style": "stat",
+   "vo": "vo/2026-12-05-7/04.mp3",
+   "secs": 12.57,
+   "sfx": [
+    {
+     "file": "sfx/riser/u_1pruylktlg-riser-3-130954.mp3",
+     "at": 0,
+     "vol": 0.4
+    },
+    {
+     "file": "sfx/impact/dragon-studio-heavy-impact-loud-515259.mp3",
+     "at": 12,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "onscreen": "Penjaga hak anak",
+   "narration": "Ia pernah menjadi komisioner KPAI, 2010 sampai 2014. Di pesantrennya, pengasuh, pendamping, dan guru membentuk satgas pencegahan kekerasan.",
+   "style": "",
+   "vo": "vo/2026-12-05-7/05.mp3",
+   "secs": 11.86,
+   "sfx": [
+    {
+     "file": "sfx/whoosh/dragon-studio-whoosh-cinematic-376875.mp3",
+     "at": 0,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
    "onscreen": "Menggerakkan KUPI",
    "narration": "Ia ikut menggagas Kongres Ulama Perempuan Indonesia, yang pertama kali digelar di Pesantren Kebon Jambu, Cirebon, tahun 2017. Kini ia memimpin Majelis Musyawarah KUPI.",
    "style": "map",
+   "vo": "vo/2026-12-05-7/06.mp3",
+   "secs": 13.32,
    "sfx": [
     {
      "file": "sfx/scan/soynoviembre-short-digital-notification-alert-2-562082.mp3",
@@ -85,9 +97,11 @@
    "narration": "Tafsirnya membumi. Lewat media sosial, ia membawa Al-Qur'an dekat dengan kehidupan sehari-hari, dan tegas menyebut kekerasan dalam rumah tangga sebagai kezaliman.",
    "style": "",
    "image": "img/santriwati-3.jpg",
+   "vo": "vo/2026-12-05-7/07.mp3",
+   "secs": 11.39,
    "sfx": [
     {
-     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
+     "file": "sfx/whoosh/dragon-studio-whoosh-effect-405447.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -97,6 +111,8 @@
    "onscreen": "Tak ada batasan untuk belajar dan berkarya",
    "narration": "Pesannya untuk para santriwati: menjadi santriwati itu tidak ada batasan untuk kalian belajar dan berkarya. Siapa nyai yang menginspirasimu? Tulis di komentar, dan tag pesantrennya.",
    "style": "quote",
+   "vo": "vo/2026-12-05-7/08.mp3",
+   "secs": 12.46,
    "sfx": [
     {
      "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
@@ -104,19 +120,24 @@
      "vol": 0.4
     },
     {
-     "file": "sfx/pop/soundreality-pop-423717.mp3",
+     "file": "sfx/pop/universfield-bubble-pop-293342.mp3",
      "at": 12,
      "vol": 0.45
     },
     {
-     "file": "sfx/klik/photos-click-409642.mp3",
-     "at": 105,
+     "file": "sfx/klik/ksjsbwuil-digital-click-3-513897.mp3",
+     "at": 298,
      "vol": 0.5
     }
    ]
   }
  ],
  "id": "2026-12-05-7",
- "music": "music/kacapi-haru.mp3",
- "vo": false
+ "kredit_foto": [
+  "santriwati-1.jpg: Wizdan Zacky Fauzan / Unsplash (unsplash.com/photos/JZwQS2-uHDE)",
+  "santriwati-2.jpg: Serhat Tug / Unsplash (unsplash.com/photos/e6L2B3He8bY)",
+  "santriwati-3.jpg: Masjid Pogung Dalangan / Unsplash (unsplash.com/photos/wfStoJnoogw)"
+ ],
+ "music": "music/kacapi-semangat.mp3",
+ "vo": true
 }
