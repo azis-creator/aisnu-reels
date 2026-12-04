@@ -8,7 +8,7 @@
    "image": "img/santriwati-1.jpg",
    "sfx": [
     {
-     "file": "sfx/impact/black_kumizhi-huge-cinematic-reverb-impact-506132.mp3",
+     "file": "sfx/impact/dragon-studio-heavy-impact-loud-515259.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -20,7 +20,7 @@
    "style": "tokoh",
    "sfx": [
     {
-     "file": "sfx/whoosh/soundreality-whoosh-end-384629.mp3",
+     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-swing-487667.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -33,7 +33,7 @@
    "image": "img/santriwati-2.jpg",
    "sfx": [
     {
-     "file": "sfx/whoosh/dragon-studio-clean-whoosh-382726.mp3",
+     "file": "sfx/whoosh/dragon-studio-whoosh-effect-405447.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -45,12 +45,12 @@
    "style": "stat",
    "sfx": [
     {
-     "file": "sfx/riser/dragon-studio-dramatic-riser-397994.mp3",
+     "file": "sfx/riser/creatorshome-sharp-riser-327342.mp3",
      "at": 0,
      "vol": 0.4
     },
     {
-     "file": "sfx/impact/dragon-studio-heavy-impact-loud-515259.mp3",
+     "file": "sfx/impact/universfield-cinematic-impact-hit-352702.mp3",
      "at": 12,
      "vol": 0.45
     }
@@ -62,7 +62,7 @@
    "style": "",
    "sfx": [
     {
-     "file": "sfx/whoosh/dragon-studio-whoosh-cinematic-376875.mp3",
+     "file": "sfx/whoosh/dragon-studio-epic-whoosh-478371.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -74,7 +74,7 @@
    "style": "map",
    "sfx": [
     {
-     "file": "sfx/scan/kuzu420-radar-beeping-192404.mp3",
+     "file": "sfx/scan/soynoviembre-short-digital-notification-alert-2-562082.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -87,7 +87,7 @@
    "image": "img/santriwati-3.jpg",
    "sfx": [
     {
-     "file": "sfx/whoosh/soundreality-whoosh-end-384629.mp3",
+     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
      "at": 0,
      "vol": 0.4
     }
@@ -99,12 +99,12 @@
    "style": "quote",
    "sfx": [
     {
-     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-swing-487667.mp3",
+     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
      "at": 0,
      "vol": 0.4
     },
     {
-     "file": "sfx/pop/universfield-bubble-pop-04-323580.mp3",
+     "file": "sfx/pop/soundreality-pop-423717.mp3",
      "at": 12,
      "vol": 0.45
     },
@@ -117,5 +117,6 @@
   }
  ],
  "id": "2026-12-05-7",
+ "music": "music/kacapi-haru.mp3",
  "vo": false
 }
