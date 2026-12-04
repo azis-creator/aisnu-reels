@@ -1,0 +1,14 @@
+{
+  "name": "aisnu-reels",
+  "private": true,
+  "description": "Mesin Reels otomatis AISNU Jawa Barat (Remotion)",
+  "scripts": {"build": "python3 scripts/build.py"},
+  "dependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@remotion/cli": "4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.548"
+  }
+}

@@ -1,0 +1,58 @@
+{
+ "label": "ULAMA PEREMPUAN JABAR",
+ "scenes": [
+  {
+   "onscreen": "SANTRIWATI TAK PUNYA BATAS",
+   "narration": "Ia percaya, santriwati tidak punya batas untuk belajar dan berkarya. Dan ia membuktikannya.",
+   "style": "cover",
+   "image": "img/santriwati-1.jpg",
+   "sfx": []
+  },
+  {
+   "onscreen": "Nyai Hj. Badriyah Fayumi",
+   "narration": "Namanya Nyai Hajjah Badriyah Fayumi. Lahir di Pati tahun 1971, ia menimba ilmu hingga Universitas Al-Azhar, Kairo.",
+   "style": "tokoh",
+   "sfx": []
+  },
+  {
+   "onscreen": "Pesantren Mahasina, Bekasi",
+   "narration": "Bersama KH Abubakar Rahziz, ia mengasuh Pesantren Mahasina di Jatiwaringin, Bekasi, pesantren Al-Qur'an dan hadis untuk melahirkan kader ulama.",
+   "style": "",
+   "image": "img/santriwati-2.jpg",
+   "sfx": []
+  },
+  {
+   "onscreen": "2022 semua lolos PTN",
+   "narration": "Mahasina berawal dari tempat mengaji sore hingga malam. Kini ada SMP dan SMA. Tahun 2022, semua santrinya yang ikut seleksi PTN, lolos.",
+   "style": "stat",
+   "sfx": []
+  },
+  {
+   "onscreen": "Penjaga hak anak",
+   "narration": "Ia pernah menjadi komisioner KPAI, 2010 sampai 2014. Di pesantrennya, pengasuh, pendamping, dan guru membentuk satgas pencegahan kekerasan.",
+   "style": "",
+   "sfx": []
+  },
+  {
+   "onscreen": "Menggerakkan KUPI",
+   "narration": "Ia ikut menggagas Kongres Ulama Perempuan Indonesia, yang pertama kali digelar di Pesantren Kebon Jambu, Cirebon, tahun 2017. Kini ia memimpin Majelis Musyawarah KUPI.",
+   "style": "map",
+   "sfx": []
+  },
+  {
+   "onscreen": "Tafsir yang membumi",
+   "narration": "Tafsirnya membumi. Lewat media sosial, ia membawa Al-Qur'an dekat dengan kehidupan sehari-hari, dan tegas menyebut kekerasan dalam rumah tangga sebagai kezaliman.",
+   "style": "",
+   "image": "img/santriwati-3.jpg",
+   "sfx": []
+  },
+  {
+   "onscreen": "Tak ada batasan untuk belajar dan berkarya",
+   "narration": "Pesannya untuk para santriwati: menjadi santriwati itu tidak ada batasan untuk kalian belajar dan berkarya. Siapa nyai yang menginspirasimu? Tulis di komentar, dan tag pesantrennya.",
+   "style": "quote",
+   "sfx": []
+  }
+ ],
+ "id": "2026-12-05-7",
+ "vo": false
+}
