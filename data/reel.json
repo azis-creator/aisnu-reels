@@ -1,23 +1,49 @@
 {
- "label": "ULAMA PEREMPUAN JABAR",
+ "id": "2026-12-12-4",
+ "label": "MENGENAL NU",
+ "music": "music/kacapi-semangat.mp3",
+ "kredit": "Foto: Alim, Haidan, Ace Lang, luthfian alfajr / Unsplash. Musik: kacapi orisinal AISNU Reels.",
  "scenes": [
   {
-   "onscreen": "SANTRIWATI TAK PUNYA BATAS",
-   "narration": "Ia percaya, santriwati tidak punya batas untuk belajar dan berkarya. Dan ia membuktikannya.",
    "style": "cover",
-   "image": "img/santriwati-1.jpg",
+   "image": "img/ansor-sajadah.jpg",
+   "onscreen": "KENAPA NAMANYA ANSOR?",
+   "narration": "Kenapa organisasi pemuda NU ini bernama Ansor? Jawabannya ada di Madinah, empat belas abad yang lalu.",
    "sfx": [
     {
-     "file": "sfx/impact/dragon-studio-heavy-impact-loud-515259.mp3",
+     "file": "sfx/impact/black_kumizhi-huge-cinematic-reverb-impact-506132.mp3",
      "at": 0,
      "vol": 0.4
     }
    ]
   },
   {
-   "onscreen": "Nyai Hj. Badriyah Fayumi",
-   "narration": "Namanya Nyai Hajjah Badriyah Fayumi. Lahir di Pati tahun 1971, ia menimba ilmu hingga Universitas Al-Azhar, Kairo.",
-   "style": "tokoh",
+   "image": "img/ansor-nabawi.jpg",
+   "onscreen": "Anshar = para penolong",
+   "narration": "Saat Nabi Muhammad hijrah ke Madinah, penduduk kota itu menyambut dan membela beliau. Mereka dikenal sebagai kaum Anshar, para penolong.",
+   "sfx": [
+    {
+     "file": "sfx/whoosh/dragon-studio-whoosh-cinematic-376875.mp3",
+     "at": 0,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "image": "img/ansor-surabaya.jpg",
+   "onscreen": "1924 Syubbanul Wathan",
+   "narration": "Di Nusantara, kisah Ansor dimulai di Surabaya. Tahun 1924, para pemuda binaan KH Abdul Wahab Hasbullah membentuk Syubbanul Wathan, artinya Pemuda Tanah Air.",
+   "sfx": [
+    {
+     "file": "sfx/whoosh/dragon-studio-whoosh-motion-405445.mp3",
+     "at": 0,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "onscreen": "1931 Persatuan Pemuda NU",
+   "narration": "Setelah NU berdiri, para pemuda ingin punya wadah sendiri. Tahun 1931, Abdullah Ubaid dan kawan-kawan membentuk Persatuan Pemuda NU, yang kemudian menjadi Pemuda NU.",
    "sfx": [
     {
      "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-swing-487667.mp3",
@@ -27,22 +53,26 @@
    ]
   },
   {
-   "onscreen": "Pesantren Mahasina, Bekasi",
-   "narration": "Bersama KH Abubakar Rahziz, ia mengasuh Pesantren Mahasina di Jatiwaringin, Bekasi, pesantren Al-Qur'an dan hadis untuk melahirkan kader ulama.",
-   "style": "",
-   "image": "img/santriwati-2.jpg",
+   "style": "quote",
+   "onscreen": "Jadilah kalian penolong agama Allah",
+   "narration": "Kiai Wahab lalu mengusulkan nama baru: Ansor. Beliau mengutip surat As-Saff ayat empat belas: jadilah kalian penolong-penolong agama Allah.",
    "sfx": [
     {
      "file": "sfx/whoosh/dragon-studio-whoosh-effect-405447.mp3",
      "at": 0,
      "vol": 0.4
+    },
+    {
+     "file": "sfx/pop/dragon-studio-pop-402322.mp3",
+     "at": 12,
+     "vol": 0.45
     }
    ]
   },
   {
-   "onscreen": "2022 semua lolos PTN",
-   "narration": "Mahasina berawal dari tempat mengaji sore hingga malam. Kini ada SMP dan SMA. Tahun 2022, semua santrinya yang ikut seleksi PTN, lolos.",
    "style": "stat",
+   "onscreen": "24 April 1934",
+   "narration": "Pada 24 April 1934, dalam Muktamar NU ke-9 di Banyuwangi, Ansor Nahdlatoel Oelama disahkan sebagai bagian pemuda NU. Ketua pertamanya HM Thohir Bakri, didampingi Abdullah Ubaid.",
    "sfx": [
     {
      "file": "sfx/riser/creatorshome-sharp-riser-327342.mp3",
@@ -50,16 +80,26 @@
      "vol": 0.4
     },
     {
-     "file": "sfx/impact/universfield-cinematic-impact-hit-352702.mp3",
+     "file": "sfx/impact/universfield-cinematic-impact-boom-05-352465.mp3",
      "at": 12,
      "vol": 0.45
     }
    ]
   },
   {
-   "onscreen": "Penjaga hak anak",
-   "narration": "Ia pernah menjadi komisioner KPAI, 2010 sampai 2014. Di pesantrennya, pengasuh, pendamping, dan guru membentuk satgas pencegahan kekerasan.",
-   "style": "",
+   "onscreen": "1937 cikal bakal Banser",
+   "narration": "Tiga tahun kemudian, di Kongres Ansor di Malang, barisan kepanduannya tampil pertama kali. Inilah cikal bakal Banser.",
+   "sfx": [
+    {
+     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
+     "at": 0,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "onscreen": "Dibekukan masa Jepang",
+   "narration": "Lalu datang masa pendudukan Jepang. Organisasi pemuda diberangus, termasuk Ansor. Banyak anggotanya kemudian ikut berjuang di masa revolusi.",
    "sfx": [
     {
      "file": "sfx/whoosh/dragon-studio-epic-whoosh-478371.mp3",
@@ -69,54 +109,85 @@
    ]
   },
   {
-   "onscreen": "Menggerakkan KUPI",
-   "narration": "Ia ikut menggagas Kongres Ulama Perempuan Indonesia, yang pertama kali digelar di Pesantren Kebon Jambu, Cirebon, tahun 2017. Kini ia memimpin Majelis Musyawarah KUPI.",
-   "style": "map",
+   "style": "stat",
+   "onscreen": "14 Desember 1949",
+   "narration": "Setelah revolusi mereda, Moh. Chusaini Tiway dari Surabaya mengusulkan Ansor dihidupkan lagi. Pada 14 Desember 1949, dihadiri Menteri Agama KH Wahid Hasyim, lahirlah nama baru: Gerakan Pemuda Ansor.",
    "sfx": [
     {
-     "file": "sfx/scan/soynoviembre-short-digital-notification-alert-2-562082.mp3",
-     "at": 0,
-     "vol": 0.4
-    }
-   ]
-  },
-  {
-   "onscreen": "Tafsir yang membumi",
-   "narration": "Tafsirnya membumi. Lewat media sosial, ia membawa Al-Qur'an dekat dengan kehidupan sehari-hari, dan tegas menyebut kekerasan dalam rumah tangga sebagai kezaliman.",
-   "style": "",
-   "image": "img/santriwati-3.jpg",
-   "sfx": [
-    {
-     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
-     "at": 0,
-     "vol": 0.4
-    }
-   ]
-  },
-  {
-   "onscreen": "Tak ada batasan untuk belajar dan berkarya",
-   "narration": "Pesannya untuk para santriwati: menjadi santriwati itu tidak ada batasan untuk kalian belajar dan berkarya. Siapa nyai yang menginspirasimu? Tulis di komentar, dan tag pesantrennya.",
-   "style": "quote",
-   "sfx": [
-    {
-     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
+     "file": "sfx/riser/dragon-studio-dramatic-riser-397994.mp3",
      "at": 0,
      "vol": 0.4
     },
     {
-     "file": "sfx/pop/soundreality-pop-423717.mp3",
+     "file": "sfx/impact/universfield-impact-cinematic-boom-02-487858.mp3",
      "at": 12,
      "vol": 0.45
+    }
+   ]
+  },
+  {
+   "image": "img/ansor-serambi.jpg",
+   "onscreen": "Membentengi umat, menyiapkan kader",
+   "narration": "Kiai Wahid Hasyim menyebut dua alasannya: untuk membentengi perjuangan umat Islam, dan untuk menyiapkan kader penerus NU.",
+   "sfx": [
+    {
+     "file": "sfx/whoosh/soundreality-whoosh-velocity-383019.mp3",
+     "at": 0,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "onscreen": "PKD - PKL - PKN",
+   "narration": "Hingga kini, Ansor adalah organisasi kader. Jenjangnya dimulai dari Pelatihan Kepemimpinan Dasar, lalu Pelatihan Kepemimpinan Lanjutan, hingga tingkat Nasional.",
+   "sfx": [
+    {
+     "file": "sfx/whoosh/dragon-studio-clean-whoosh-382726.mp3",
+     "at": 0,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "onscreen": "Banser: kader inti Ansor",
+   "narration": "Anggota Ansor yang lulus PKD dapat melanjutkan ke Diklatsar Banser, Barisan Ansor Serbaguna, satuan kader inti di bawah GP Ansor.",
+   "sfx": [
+    {
+     "file": "sfx/whoosh/soundreality-whoosh-end-384629.mp3",
+     "at": 0,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "image": "img/ansor-tasik.jpg",
+   "onscreen": "Mulai dari PKD",
+   "narration": "Ingin bergabung? Hubungi pengurus Ansor di kecamatanmu dan ikuti PKD berikutnya. Kirim video ini ke temanmu yang ingin aktif di NU.",
+   "sfx": [
+    {
+     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
+     "at": 0,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "secs": 4,
+   "onscreen": "Sumber: NU Online, Ensiklopedia Sejarah Indonesia",
+   "narration": "",
+   "sfx": [
+    {
+     "file": "sfx/whoosh/dragon-studio-dramatic-whoosh-transition-sfx-641040.mp3",
+     "at": 0,
+     "vol": 0.4
     },
     {
-     "file": "sfx/klik/photos-click-409642.mp3",
-     "at": 105,
+     "file": "sfx/klik/ksjsbwuil-digital-click-3-513897.mp3",
+     "at": 45,
      "vol": 0.5
     }
    ]
   }
  ],
- "id": "2026-12-05-7",
- "music": "music/kacapi-haru.mp3",
  "vo": false
 }
